@@ -14,31 +14,49 @@
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li class="dropdown">
-                 <a href="#products">Products ▼</a>
-                 <div class="dropdown-content">
-                 <div class="dropdown-product">
-            <img src="images/pillows.jpeg" alt="Pillow"s>
-            <h4>Premium Pillows</h4>
-            <p class="price">Rs. 900</p>
-        </div>
-        <div class="dropdown-product">
-            <img src="images/pack of six washclothes.jpeg" alt="Wash Cloths">
-            <h4>Comfortable Wash Cloths</h4>
-            <p class="price">Rs. 1,200 - Rs. 2,500</p>
-        </div>
-        <div class="dropdown-product">
-            <img src="images/washclothes.jpeg" alt="Wash Cloths">
-            <h4>Premium Wash Cloths</h4>
-            <p class="price">Rs. 150 - Rs. 300</p>
-        </div>
-        <div class="dropdown-product">
-            <img src="images/hair drying cap.jpeg" alt="Hair Cap">
-            <h4>Premium Hair Cap</h4>
-            <p class="price">Rs. 150 - Rs. 300</p>
-        </div>
-        <a href="images/products-catalog.pdf" class="view-all" target="_blank">View All Products →</a>
-    </div>
-    </li>
+                <a href="#products">Products ▼</a>
+                <div class="dropdown-content" id="dropdownProducts">
+                    
+                    <!-- Towels Category -->
+                    <div class="dropdown-category">
+                        Towels <span class="dropdown-arrow">→</span>
+                        <div class="dropdown-submenu">
+                            <a href="products.html#towels" class="dropdown-submenu-item">Hanging Towels</a>
+                            <a href="products.html#towels" class="dropdown-submenu-item">Kitchen Towels</a>
+                            <a href="products.html#towels" class="dropdown-submenu-item">Bath Towels</a>
+                        </div>
+                    </div>
+
+                    <!-- Pillows Category -->
+                    <div class="dropdown-category">
+                        Pillows <span class="dropdown-arrow">→</span>
+                        <div class="dropdown-submenu">
+                            <a href="products.html#pillows" class="dropdown-submenu-item">Bed Pillows</a>
+                            <a href="products.html#pillows" class="dropdown-submenu-item">Premium Pillows</a>
+                        </div>
+                    </div>
+
+                    <!-- Wash Cloths Category -->
+                    <div class="dropdown-category">
+                        Wash Cloths <span class="dropdown-arrow">→</span>
+                        <div class="dropdown-submenu">
+                            <a href="products.html#washcloths" class="dropdown-submenu-item">Premium Wash Cloths</a>
+                            <a href="products.html#washcloths" class="dropdown-submenu-item">Comfortable Wash Cloths</a>
+                        </div>
+                    </div>
+
+                    <!-- Hair Caps Category -->
+                    <div class="dropdown-category">
+                        Hair Caps <span class="dropdown-arrow">→</span>
+                        <div class="dropdown-submenu">
+                            <a href="products.html#haircaps" class="dropdown-submenu-item">Premium Hair Caps</a>
+                            <a href="products.html#haircaps" class="dropdown-submenu-item">Hair Drying Caps</a>
+                        </div>
+                    </div>
+
+                    <a href="products.html" class="view-all">View All Products →</a>
+                </div>
+            </li>
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -50,7 +68,7 @@
         <div class="hero-content">
             <h2>Welcome to Elite Home Textiles</h2>
             <p>Premium Quality Towels, Pillows & Home Furnishings</p>
-            <button class="btn">Explore Products</button>
+            <a href="products.html" class="btn">Explore Products</a>
         </div>
     </section>
 
@@ -93,13 +111,85 @@
 
     <!-- About Section -->
     <section id="about" class="about">
-        <div class="container">
-            <h2>About Elite Home Textiles</h2>
-            <p>We are a leading manufacturer and supplier of premium home textiles in Karachi. With over 10 years of experience, we provide high-quality towels, pillows, and wash cloths to retailers across Pakistan.</p>
-            <p>Our commitment is to deliver exceptional quality at competitive prices.</p>
-        </div>
-    </section>
+	<div class="container">
+		<h2>About Elite Home Textiles</h2>
+		<p>Elite Home Textiles is a premier manufacturer and supplier of premium home textile products in Karachi, Pakistan. With over 10 years of dedicated experience in the industry, we have established ourselves as a trusted partner for retailers and businesses across the nation. Our comprehensive product range includes high-quality towels, comfortable pillows, soft wash cloths, and innovative home furnishing solutions designed to meet the diverse needs of customers.</p>
 
+<p>We pride ourselves on sourcing the finest materials and employing advanced manufacturing techniques to ensure every product meets the highest standards of quality, durability, and comfort. Our state-of-the-art production facilities and skilled workforce enable us to deliver consistent excellence across all our product lines.</p>
+
+<p>Our commitment extends beyond just providing exceptional products. We are dedicated to delivering outstanding customer service, competitive pricing, and reliable partnerships with our retail partners. We believe in building long-term relationships based on trust, transparency, and mutual growth.</p>
+
+<p>Whether you're looking for premium towels for your boutique, comfortable pillows for your hotel chain, or quality wash cloths for your business, Elite Home Textiles is your ideal partner. We combine tradition with innovation, quality with affordability, and reliability with professionalism to exceed your expectations at every step.</p>
+			
+	</div>
+</section>
+<!-- Scrolling Products Ticker -->
+	<div class="about-showcase-scroll">
+		<div class="about-cards-wrapper">
+			<!-- Card 1 -->
+			<div class="about-card-scroll">
+				<img src="images/Bed Pillow.jpg" alt="Premium Comfortable Pillow">
+				<h3>Premium Quality Pillows</h3>
+				<p>Elite Ballfiber Quality Sleep</p>
+			</div>
+
+			<!-- Card 2 -->
+			<div class="about-card-scroll">
+				<img src="images/bed pillows.jpeg" alt="Premium Comfortable Pillow">
+				<h3>Premium Quality Pillows</h3>
+				<p>Elite Ballfiber Quality Sleep</p>
+			</div>
+
+
+			<!-- Card 3 -->
+			<div class="about-card-scroll">
+				<img src="images/cap hair drying.jpeg" alt="Premium Hair Drying Cap">
+				<h3>Dries hair faster without too much direct heat</h3>
+				<p>Soft & Absorbent Quality</p>
+			</div>
+
+			<!-- Card 4 -->
+			<div class="about-card-scroll">
+				<img src="images/hair drying.jpeg" alt="Premium Hair Drying Cap">
+				<h3>Dries hair faster without too much direct heat</h3>
+				<p>Soft & Absorbent Quality</p>
+			</div>
+
+			<!-- Card 5 -->
+			<div class="about-card-scroll">
+				<img src="images/kitchen hanging towel.jpeg" alt="Absorbs water quickly and dries fast">
+				<h3> Super Absorbent Towels</h3>
+				<p>Premium Quality</p>
+			</div>
+
+			<!-- Card 6 -->
+			<div class="about-card-scroll">
+				<img src="images/slipper.jpeg" alt="Premium Slippers for Home Use">
+				<h3>Comfortable to wear after shower</h3>
+				<p>Soft & Absorbent Quality</p>
+			</div>
+
+            <!-- Card 7 -->
+			<div class="about-card-scroll">
+				<img src="images/microfiber duster.jpeg" alt="Perfect Cleaner for Home Use">
+				<h3>Reusable and Washable</h3>
+				<p>Soft & Absorbent Quality</p>
+			</div>
+
+            <!-- Card 8 -->
+			<div class="about-card-scroll">
+				<img src="images/microfiber roll.jpeg" alt="Perfect Cleaner for Home Use">
+				<h3>Reusable and Washable</h3>
+				<p>Soft & Absorbent Quality</p>
+			</div>
+            <!-- Card 9 -->
+			<div class="about-card-scroll">
+				<img src="images/neckpillow-2.jpeg" alt="High Quality Neck Pillow for Travel and Home Use">
+				<h3>Useful for Travel and Office Use</h3>
+				<p>Premium Quality Ballfiber</p>
+			</div>
+		</div> 
+	</div>
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
